@@ -36,6 +36,7 @@ export default defineConfig({
         { label: 'ロストアイランド', slug: 'seasons' },
         { label: '攻略の考え方', slug: 'policy' },
         { label: '初期配置の考え方', slug: 'starting-position' },
+        { label: '参加アライアンスと情勢', slug: 'lost-island/alliances-status' },
         { label: '外交', slug: 'diplomacy' },
         { label: '参加方法', slug: 'participation' },
         { label: '建設・拠点攻略', slug: 'towers-npc' },
