@@ -49,6 +49,7 @@ export default defineConfig({
           { slug: 'lost-island/season-special-ants' },
           { slug: 'lost-island/territory-outposts' },
           { slug: 'lost-island/objectives-occupation' },
+          { slug: 'lost-island/achievements-rankings' },
           { slug: 'lost-island/rewards-rescue' }
         ] }
       ] },
