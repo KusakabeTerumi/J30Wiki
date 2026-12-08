@@ -44,6 +44,7 @@ export default defineConfig({
         { label: 'ロストアイランドの詳細ガイド', collapsed: true, items: [
           { slug: 'lost-island/rules' },
           { slug: 'lost-island/resources-neutrals' },
+          { slug: 'lost-island/mudskipper-event' },
           { slug: 'lost-island/colonies-soldiers' },
           { slug: 'lost-island/strengthening' },
           { slug: 'lost-island/season-special-ants' },
