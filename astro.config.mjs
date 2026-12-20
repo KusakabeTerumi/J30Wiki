@@ -43,6 +43,7 @@ export default defineConfig({
         { label: '資源の準備', slug: 'troops-resources' },
         { label: 'ロストアイランドの詳細ガイド', collapsed: true, items: [
           { slug: 'lost-island/rules' },
+          { slug: 'lost-island/central-tunnel-preparation' },
           { slug: 'lost-island/resources-neutrals' },
           { slug: 'lost-island/mudskipper-event' },
           { slug: 'lost-island/colonies-soldiers' },
